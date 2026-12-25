@@ -19,12 +19,23 @@ Aplicação desktop de agenda de contatos em C# com Windows Forms e banco de dad
 - Visual Studio
 - MySQL em execução (por exemplo, via XAMPP), com o banco de dados da aplicação criado
 
+## Configuração
+
+A senha do MySQL não fica no código: a aplicação a lê da variável de ambiente `AGENDA_DB_PASSWORD`. Defina a sua senha localmente antes de executar, por exemplo no PowerShell:
+
+```powershell
+$env:AGENDA_DB_PASSWORD = "sua_senha_local"
+```
+
+Ou defina a variável nas configurações de variáveis de ambiente do Windows. Não grave a senha real no código nem a envie para o repositório.
+
 ## Como executar
 
 1. Clone este repositório.
 2. Inicie o MySQL (por exemplo, pelo painel do XAMPP).
-3. Abra a solução `CRUD.sln` no Visual Studio.
-4. Execute o projeto (F5).
+3. Defina a variável de ambiente `AGENDA_DB_PASSWORD` com a sua senha local do MySQL.
+4. Abra a solução `CRUD.sln` no Visual Studio.
+5. Execute o projeto (F5).
 
 ## Autor
 
